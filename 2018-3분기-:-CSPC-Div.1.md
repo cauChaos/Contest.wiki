@@ -85,3 +85,23 @@
   https://www.acmicpc.net/problem/1406 : 에디터
 
   https://www.acmicpc.net/problem/5397 : 키로거
+
+
+
+# #012 ( 08 / 09 )
+
+- Summary
+
+  https://www.acmicpc.net/group/practice/2115/49
+
+- Problem
+
+  https://www.acmicpc.net/problem/1991 : 트리 순회
+
+  https://www.acmicpc.net/problem/1068 : 트리
+
+  https://www.acmicpc.net/problem/5639 : 이진 검색 트리
+
+  https://www.acmicpc.net/problem/9237 : 이장님 초대
+
+  https://www.acmicpc.net/problem/2213 : 트리의 독립집합
