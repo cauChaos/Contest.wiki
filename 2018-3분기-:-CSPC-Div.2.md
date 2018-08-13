@@ -87,3 +87,23 @@
   https://www.acmicpc.net/problem/1003 : 피보나치 함수
 
   https://www.acmicpc.net/problem/10250 : ACM 호텔
+
+
+
+# 012 ( 08 / 07 )
+
+- Summary
+
+  https://www.acmicpc.net/group/practice/2115/48
+
+- Problem
+
+  https://www.acmicpc.net/problem/1159 : 농구 경기
+
+  https://www.acmicpc.net/problem/1157 : 단어 공부
+
+  https://www.acmicpc.net/problem/11654 : 아스키 코드
+
+  https://www.acmicpc.net/problem/5622 : 다이얼
+
+  https://www.acmicpc.net/problem/1475 : 방 번호
