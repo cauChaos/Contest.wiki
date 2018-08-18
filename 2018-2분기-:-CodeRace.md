@@ -14,6 +14,12 @@
 
 
 
+- 감독
+
+  17 이승찬, 17 송정우, 17 허보성, 17 최성진
+
+
+
 - 후원
 
   StartLink
@@ -34,7 +40,7 @@
 
 - 문제
 
-  https://www.acmicpc.net/problem/15719 : 중복된 숫자 by Jaemin Han
+  https://www.acmicpc.net/problem/15719 : 중복된 숫자 by 16 한재민
 
   https://www.acmicpc.net/problem/15720 : 카우버거
 
@@ -44,4 +50,4 @@
 
   https://www.acmicpc.net/problem/15723 : n답 논법
 
-  https://www.acmicpc.net/problem/15724 : 주지수 by Inseo Park
+  https://www.acmicpc.net/problem/15724 : 주지수 by 15 박인서
