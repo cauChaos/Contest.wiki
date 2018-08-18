@@ -1,4 +1,4 @@
-# Cosmos Camp
+# COSMOS CAMP
 
 Part 1 A. 02557번 : Hello World
 
