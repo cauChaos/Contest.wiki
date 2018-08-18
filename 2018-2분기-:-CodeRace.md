@@ -2,11 +2,13 @@
 
 
 
-- Host
+- 주최
 
   ChAOS, CLUG, Netory, ZeroPage
 
+- 주관
 
+  
 
 - Sponsor
 
