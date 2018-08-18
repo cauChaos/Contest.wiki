@@ -6,29 +6,33 @@
 
   ChAOS, CLUG, Netory, ZeroPage
 
+
+
 - 주관
 
-  
+  17 이민욱
 
-- Sponsor
+
+
+- 후원
 
   StartLink
 
 
 
-- Summary
+- 요약
 
   https://www.acmicpc.net/contest/view/292
 
 
 
-- Result
+- 결과
 
   https://www.acmicpc.net/contest/board/292
 
 
 
-- Problem
+- 문제
 
   https://www.acmicpc.net/problem/15719 : 중복된 숫자 by Jaemin Han
 
