@@ -76,154 +76,164 @@
 
   https://www.acmicpc.net/problem/1780 : 종이의 개수
 
+
+
 - 문제 Part 2
 
-https://www.acmicpc.net/problem/1074번 : Z
+  https://www.acmicpc.net/problem/1074 : Z
 
-https://www.acmicpc.net/problem/2150번 : Strongly Connected Componen
+  https://www.acmicpc.net/problem/2150 : Strongly Connected Componen
 
-https://www.acmicpc.net/problem/3985번 : 롤 케이크
+  https://www.acmicpc.net/problem/3985 : 롤 케이크
 
-https://www.acmicpc.net/problem/4673번 : 셀프 넘버
+  https://www.acmicpc.net/problem/4673 : 셀프 넘버
 
-https://www.acmicpc.net/problem/9657번 : 돌 게임 3
+  https://www.acmicpc.net/problem/9657 : 돌 게임 3
 
-https://www.acmicpc.net/problem/1766번 : 문제집
+  https://www.acmicpc.net/problem/1766 : 문제집
 
-https://www.acmicpc.net/problem/11280번 : 2-SAT - 3
+  https://www.acmicpc.net/problem/11280 : 2-SAT - 3
 
-https://www.acmicpc.net/problem/10757번 : 큰 수 A+B
+  https://www.acmicpc.net/problem/10757 : 큰 수 A+B
 
-https://www.acmicpc.net/problem/11437번 : LCA
+  https://www.acmicpc.net/problem/11437 : LCA
 
-https://www.acmicpc.net/problem/2570번 : 비숍2
+  https://www.acmicpc.net/problem/2570 : 비숍2
 
-https://www.acmicpc.net/problem/2991번 : 사나운 개
+  https://www.acmicpc.net/problem/2991 : 사나운 개
 
-https://www.acmicpc.net/problem/14561번 : 회문
+  https://www.acmicpc.net/problem/14561 : 회문
 
-https://www.acmicpc.net/problem/14729번 : 칠무해
+  https://www.acmicpc.net/problem/14729 : 칠무해
 
-https://www.acmicpc.net/problem/10881번 : 프로도의 선물 포장
+  https://www.acmicpc.net/problem/10881 : 프로도의 선물 포장
 
-https://www.acmicpc.net/problem/13168번 : 내일로 여행
+  https://www.acmicpc.net/problem/13168 : 내일로 여행
 
-https://www.acmicpc.net/problem/15562번 : 네트워크
+  https://www.acmicpc.net/problem/15562 : 네트워크
 
-https://www.acmicpc.net/problem/15502번 : K-균등 문자열
+  https://www.acmicpc.net/problem/15502 : K-균등 문자열
 
-https://www.acmicpc.net/problem/13314번 : 플로이드에 오타가?
+  https://www.acmicpc.net/problem/13314 : 플로이드에 오타가?
 
-https://www.acmicpc.net/problem/13565번 : 침투
+  https://www.acmicpc.net/problem/13565 : 침투
 
-https://www.acmicpc.net/problem/11497번 : 통나무 건너뛰기
+  https://www.acmicpc.net/problem/11497 : 통나무 건너뛰기
 
-https://www.acmicpc.net/problem/11062번 : 카드 게임
+  https://www.acmicpc.net/problem/11062 : 카드 게임
 
-https://www.acmicpc.net/problem/11066번 : 파일 합치기
+  https://www.acmicpc.net/problem/11066 : 파일 합치기
 
-https://www.acmicpc.net/problem/4256번 : 트리
+  https://www.acmicpc.net/problem/4256 : 트리
 
-https://www.acmicpc.net/problem/9455번 : 박스
+  https://www.acmicpc.net/problem/9455 : 박스
 
-https://www.acmicpc.net/problem/8895번 : 막대 배치
+  https://www.acmicpc.net/problem/8895 : 막대 배치
 
-https://www.acmicpc.net/problem/1058번 : 친구
 
-https://www.acmicpc.net/problem/3988번 : 수 고르기
 
-https://www.acmicpc.net/problem/2437번 : 저울
+- 문제 Part 3
 
-https://www.acmicpc.net/problem/3053번 : 택시 기하학
+  https://www.acmicpc.net/problem/1058 : 친구
 
-https://www.acmicpc.net/problem/1019번 : 책 페이지
+  https://www.acmicpc.net/problem/3988 : 수 고르기
 
-https://www.acmicpc.net/problem/1157번 : 단어 공부
+  https://www.acmicpc.net/problem/2437 : 저울
 
-https://www.acmicpc.net/problem/1987번 : 알파벳
+  https://www.acmicpc.net/problem/3053 : 택시 기하학
 
-https://www.acmicpc.net/problem/11375번 : 열혈강호
+  https://www.acmicpc.net/problem/1019 : 책 페이지
 
-https://www.acmicpc.net/problem/1167번 : 트리의 지름
+  https://www.acmicpc.net/problem/1157 : 단어 공부
 
-https://www.acmicpc.net/problem/7578번 : 공장
+  https://www.acmicpc.net/problem/1987 : 알파벳
 
-https://www.acmicpc.net/problem/9576번 : 책 나눠주기
+  https://www.acmicpc.net/problem/11375 : 열혈강호
 
-https://www.acmicpc.net/problem/3980번 : 선발 명단
+  https://www.acmicpc.net/problem/1167 : 트리의 지름
 
-https://www.acmicpc.net/problem/8983번 : 사냥꾼
+  https://www.acmicpc.net/problem/7578 : 공장
 
-https://www.acmicpc.net/problem/5397번 : 키로거
+  https://www.acmicpc.net/problem/9576 : 책 나눠주기
 
-https://www.acmicpc.net/problem/2870번 : 수학숙제
+  https://www.acmicpc.net/problem/3980 : 선발 명단
 
-https://www.acmicpc.net/problem/3653번 : 영화 수집
+  https://www.acmicpc.net/problem/8983 : 사냥꾼
 
-https://www.acmicpc.net/problem/11812번 : K진 트리
+  https://www.acmicpc.net/problem/5397 : 키로거
 
-https://www.acmicpc.net/problem/5052번 : 전화번호 목록
+  https://www.acmicpc.net/problem/2870 : 수학숙제
 
-https://www.acmicpc.net/problem/9240번 : 로버트 후드
+  https://www.acmicpc.net/problem/3653 : 영화 수집
 
-https://www.acmicpc.net/problem/1005번 : ACM Craft
+  https://www.acmicpc.net/problem/11812 : K진 트리
 
-https://www.acmicpc.net/problem/11585번 : 속타는 저녁 메뉴
+  https://www.acmicpc.net/problem/5052 : 전화번호 목록
 
-https://www.acmicpc.net/problem/1717번 : 집합의 표현
+  https://www.acmicpc.net/problem/9240 : 로버트 후드
 
-https://www.acmicpc.net/problem/1793번 : 타일링
+  https://www.acmicpc.net/problem/1005 : ACM Craft
 
-https://www.acmicpc.net/problem/1990번 : 소수인팰린드롬
+  https://www.acmicpc.net/problem/11585 : 속타는 저녁 메뉴
 
-https://www.acmicpc.net/problem/1701번 : Cubeditor
+  https://www.acmicpc.net/problem/1717 : 집합의 표현
 
-https://www.acmicpc.net/problem/1865번 : 웜홀
+  https://www.acmicpc.net/problem/1793 : 타일링
 
-https://www.acmicpc.net/problem/1937번 : 욕심쟁이 판다
+  https://www.acmicpc.net/problem/1990 : 소수인팰린드롬
 
-https://www.acmicpc.net/problem/2014번 : 소수의 곱
+  https://www.acmicpc.net/problem/1701 : Cubeditor
 
-https://www.acmicpc.net/problem/1722번 : 순열의 순서
 
-https://www.acmicpc.net/problem/1212번 : 8진수 2진수
 
-https://www.acmicpc.net/problem/14728번 : 벼락치기
+- 문제 Part 4
 
-https://www.acmicpc.net/problem/2512번 : 예산
+  https://www.acmicpc.net/problem/1865 : 웜홀
 
-Part 4 H. 02436번 : 공약수
+  https://www.acmicpc.net/problem/1937 : 욕심쟁이 판다
 
-Part 4 I. 14868번 : 문명
+  https://www.acmicpc.net/problem/2014 : 소수의 곱
 
-Part 4 J. 13310번 : 먼 별
+  https://www.acmicpc.net/problem/1722 : 순열의 순서
 
-Part 4 K. 10840번 : 구간 성분
+  https://www.acmicpc.net/problem/1212 : 8진수 2진수
 
-Part 4 L. 10165번 : 버스 노선
+  https://www.acmicpc.net/problem/14728 : 벼락치기
 
-Part 4 M. 08986번 : 전봇대
+  https://www.acmicpc.net/problem/2512 : 예산
 
-Part 4 N. 10875번 : 뱀
+  https://www.acmicpc.net/problem/2436 : 공약수
 
-Part 4 O. 13161번 : 분단의 슬픔
+  https://www.acmicpc.net/problem/14868 : 문명
 
-Part 4 P. 15642번 : Thinking Station
+  https://www.acmicpc.net/problem/13310 : 먼 별
 
-Part 4 Q. 08913번 : 문자열 뽑기
+  https://www.acmicpc.net/problem/10840 : 구간 성분
 
-Part 4 R. 11493번 : 동전 교환
+  https://www.acmicpc.net/problem/10165 : 버스 노선
 
-Part 4 S. 13330번 : 유사 팰린드롬
+  https://www.acmicpc.net/problem/8986 : 전봇대
 
-Part 4 T. 10253번 : 헨리
+  https://www.acmicpc.net/problem/10875 : 뱀
 
-Part 4 U. 09466번 : 텀 프로젝트
+  https://www.acmicpc.net/problem/13161 : 분단의 슬픔
 
-Part 4 V. 11495번 : 격자 0 만들기
+  https://www.acmicpc.net/problem/15642 : Thinking Station
 
-Part 4 W. 09463번 : 순열 그래프
+  https://www.acmicpc.net/problem/8913 : 문자열 뽑기
 
-Part 4 X. 08901번 : 화학 제품
+  https://www.acmicpc.net/problem/11493 : 동전 교환
 
-Part 4 Y. 15636번 : Linear Algebra and Group
+  https://www.acmicpc.net/problem/13330 : 유사 팰린드롬
+
+  https://www.acmicpc.net/problem/10253 : 헨리
+
+  https://www.acmicpc.net/problem/9466 : 텀 프로젝트
+
+  https://www.acmicpc.net/problem/11495 : 격자 0 만들기
+
+  https://www.acmicpc.net/problem/9463 : 순열 그래프
+
+  https://www.acmicpc.net/problem/8901 : 화학 제품
+
+  https://www.acmicpc.net/problem/15636 : Linear Algebra and Group
