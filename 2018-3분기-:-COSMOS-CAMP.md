@@ -1,5 +1,7 @@
 # COSMOS CAMP
 
+
+
 - 주최
 
   ChAOS
@@ -22,57 +24,57 @@
 
 
 
-- 문제
+- 문제 Part 1
 
-Part 1 A. 02557번 : Hello World
+  https://www.acmicpc.net/problem/2557 : Hello World
 
-Part 1 B. 02947번 : 나무 조각
+  https://www.acmicpc.net/problem/2947 : 나무 조각
 
-Part 1 C. 10699번 : 오늘 날짜
+  https://www.acmicpc.net/problem/10699 : 오늘 날짜
 
-Part 1 D. 02783번 : 삼각 김밥
+  https://www.acmicpc.net/problem/2783 : 삼각 김밥
 
-Part 1 E. 02992번 : 크면서 작은 수
+  https://www.acmicpc.net/problem/2992 : 크면서 작은 수
 
-Part 1 F. 09095번 : 1, 2, 3 더하기
+  https://www.acmicpc.net/problem/9095 : 1, 2, 3 더하기
 
-Part 1 G. 02921번 : 도미노
+  https://www.acmicpc.net/problem/2921 : 도미노
 
-Part 1 H. 10798번 : 세로읽기
+  https://www.acmicpc.net/problem/10798 : 세로읽기
 
-Part 1 I. 02583번 : 영역 구하기
+  https://www.acmicpc.net/problem/2583 : 영역 구하기
 
-Part 1 J. 10448번 : 유레카 이론
+  https://www.acmicpc.net/problem/10448 : 유레카 이론
 
-Part 1 K. 01057번 : 토너먼트
+  https://www.acmicpc.net/problem/1057 : 토너먼트
 
-Part 1 L. 01026번 : 보물
+  https://www.acmicpc.net/problem/1026 : 보물
 
-Part 1 M. 02110번 : 공유기 설치
+  https://www.acmicpc.net/problem/2110 : 공유기 설치
 
-Part 1 N. 04485번 : 녹색 옷 입은 애가 젤다지?
+  https://www.acmicpc.net/problem/4485 : 녹색 옷 입은 애가 젤다지?
 
-Part 1 O. 02985번 : 세 수
+  https://www.acmicpc.net/problem/2985 : 세 수
 
-Part 1 P. 11404번 : 플로이드
+  https://www.acmicpc.net/problem/11404 : 플로이드
 
-Part 1 Q. 01298번 : 노트북의 주인을 찾아서
+  https://www.acmicpc.net/problem/1298 : 노트북의 주인을 찾아서
 
-Part 1 R. 06321번 : IBM 빼기 1
+  https://www.acmicpc.net/problem/6321 : IBM 빼기 1
 
-Part 1 S. 05598번 : 카이사르 암호
+  https://www.acmicpc.net/problem/5598 : 카이사르 암호
 
-Part 1 T. 01159번 : 농구 경기
+  https://www.acmicpc.net/problem/1159 : 농구 경기
 
-Part 1 U. 06118번 : 숨바꼭질
+  https://www.acmicpc.net/problem/6118 : 숨바꼭질
 
-Part 1 V. 01922번 : 네트워크 연결
+  https://www.acmicpc.net/problem/1922 : 네트워크 연결
 
-Part 1 W. 02718번 : 타일 채우기
+  https://www.acmicpc.net/problem/2718 : 타일 채우기
 
-Part 1 X. 01344번 : 축구
+  https://www.acmicpc.net/problem/1344 : 축구
 
-Part 1 Y. 01780번 : 종이의 개수
+  https://www.acmicpc.net/problem/1780 : 종이의 개수
 
 Part 2 A. 01074번 : Z
 
