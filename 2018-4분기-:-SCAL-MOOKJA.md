@@ -1,5 +1,5 @@
 # Soong-sil Chung-ang Algorithm League
-( SCAL-MOOKJA )
+# ( SCAL-MOOKJA )
 
 
 
